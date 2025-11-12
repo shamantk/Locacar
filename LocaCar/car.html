@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LocaCar - Aluguel de Veículos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>LocaCar</h1>
+  </header>
+
+  <nav class="categorias">
+    <button class="ativo" data-categoria="todos">Todos</button>
+    <button data-categoria="hatch">Hatch</button>
+    <button data-categoria="sedan">Sedan</button>
+    <button data-categoria="suv">SUV</button>
+    <button data-categoria="luxo">Luxo</button>
+  </nav>
+
+  <main>
+    <h2>Veículos disponíveis</h2>
+    <div class="carros-container">
+
+      <!-- Sedan - Honda Civic -->
+      <div class="carro-card" data-categoria="sedan">
+        <img src="hondacivic.png" alt="Honda Civic">
+        <div class="info">
+          <span class="categoria sedan">Sedan</span>
+          <h3>Honda Civic</h3>
+          <p class="ano">2023</p>
+          <ul>
+            <li>Ar condicionado</li>
+            <li>Direção elétrica</li>
+            <li>5 lugares</li>
+            <li>Câmbio automático</li>
+          </ul>
+          <p class="preco">Diária a partir de <strong>R$ 150,00</strong></p>
+          <input type="date" class="data-reserva">
+          <button class="reservar">Reservar</button>
+        </div>
+      </div>
+
+      <!-- Hatch - Volkswagen Gol -->
+      <div class="carro-card" data-categoria="hatch">
+        <img src="volkwagen 22.jpg" alt="Volkswagen Gol">
+        <div class="info">
+          <span class="categoria hatch">Hatch</span>
+          <h3>Volkswagen Gol</h3>
+          <p class="ano">2022</p>
+          <ul>
+            <li>Ar condicionado</li>
+            <li>Direção hidráulica</li>
+            <li>5 lugares</li>
+            <li>Econômico</li>
+          </ul>
+          <p class="preco">Diária a partir de <strong>R$ 90,00</strong></p>
+          <input type="date" class="data-reserva">
+          <button class="reservar">Reservar</button>
+        </div>
+      </div>
+
+      <!-- SUV - Toyota RAV4 -->
+      <div class="carro-card" data-categoria="suv">
+        <img src="lateral-toyota-rav4-hybrid.jpg" alt="Toyota RAV4">
+        <div class="info">
+          <span class="categoria suv">SUV</span>
+          <h3>Toyota RAV4</h3>
+          <p class="ano">2024</p>
+          <ul>
+            <li>4x4</li>
+            <li>Ar condicionado</li>
+            <li>7 lugares</li>
+            <li>Porta-malas amplo</li>
+          </ul>
+          <p class="preco">Diária a partir de <strong>R$ 220,00</strong></p>
+          <input type="date" class="data-reserva">
+          <button class="reservar">Reservar</button>
+        </div>
+      </div>
+
+      <!-- Luxo - Mercedes Classe C -->
+      <div class="carro-card" data-categoria="luxo">
+        <img src="mercedes-c-klasse-limousine-2021.jpg" alt="Mercedes-Benz Classe C">
+        <div class="info">
+          <span class="categoria luxo">Luxo</span>
+          <h3>Mercedes-Benz Classe C</h3>
+          <p class="ano">2024</p>
+          <ul>
+            <li>Bancos de couro</li>
+            <li>Som premium</li>
+            <li>Câmera 360°</li>
+            <li>Teto solar</li>
+          </ul>
+          <p class="preco">Diária a partir de <strong>R$ 400,00</strong></p>
+          <input type="date" class="data-reserva">
+          <button class="reservar">Reservar</button>
+        </div>
+      </div>
+
+      <!-- Sedan - Toyota Corolla -->
+      <div class="carro-card" data-categoria="sedan">
+        <img src="Toyota-Corolla-GR-Sport-2025-1.webp" alt="Toyota Corolla">
+        <div class="info">
+          <span class="categoria sedan">Sedan</span>
+          <h3>Toyota Corolla</h3>
+          <p class="ano">2023</p>
+          <ul>
+            <li>Híbrido</li>
+            <li>Ar condicionado</li>
+            <li>5 lugares</li>
+            <li>Econômico</li>
+          </ul>
+          <p class="preco">Diária a partir de <strong>R$ 180,00</strong></p>
+          <input type="date" class="data-reserva">
+          <button class="reservar">Reservar</button>
+        </div>
+      </div>
+
+      <!-- Hatch - Fiat Argo -->
+      <div class="carro-card" data-categoria="hatch">
+        <img src="FIAT_ARGO_1.3_FIREFLY_FLEX_ENDURANCE_MANUAL_37973815131086822.webp" alt="Fiat Argo">
+        <div class="info">
+          <span class="categoria hatch">Hatch</span>
+          <h3>Fiat Argo</h3>
+          <p class="ano">2022</p>
+          <ul>
+            <li>Ar condicionado</li>
+            <li>Direção elétrica</li>
+            <li>5 lugares</li>
+            <li>Compacto</li>
+          </ul>
+          <p class="preco">Diária a partir de <strong>R$ 85,00</strong></p>
+          <input type="date" class="data-reserva">
+          <button class="reservar">Reservar</button>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 LocaCar - Todos os direitos reservados</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
